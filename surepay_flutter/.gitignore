@@ -31,6 +31,7 @@ build/
 .packages
 *.g.dart
 *.freezed.dart
+coverage/
 
 # Environment
 .env*

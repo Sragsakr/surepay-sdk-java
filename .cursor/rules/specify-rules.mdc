@@ -8,6 +8,8 @@ alwaysApply: true
 Auto-generated from all feature plans. Last updated: 2026-03-02
 
 ## Active Technologies
+- Dart 3.x / Flutter 3.x (stable) + Flutter SDK; `flutter_test` (test); `coverage` (dev, for line coverage); optional `test_cov_console` or `dlcov` for threshold/console reporting (002-surepay-unit-tests)
+- N/A (test artifacts: lcov.info, console/CI logs) (002-surepay-unit-tests)
 
 - Dart 3.x / Flutter 3.x (stable) + Flutter SDK; `dart:io` for TCP (`Socket`); no third-party protocol dependencies (001-surepay-flutter-sdk)
 
@@ -27,6 +29,7 @@ tests/
 Dart 3.x / Flutter 3.x (stable): Follow standard conventions
 
 ## Recent Changes
+- 002-surepay-unit-tests: Added Dart 3.x / Flutter 3.x (stable) + Flutter SDK; `flutter_test` (test); `coverage` (dev, for line coverage); optional `test_cov_console` or `dlcov` for threshold/console reporting
 
 - 001-surepay-flutter-sdk: Added Dart 3.x / Flutter 3.x (stable) + Flutter SDK; `dart:io` for TCP (`Socket`); no third-party protocol dependencies
 

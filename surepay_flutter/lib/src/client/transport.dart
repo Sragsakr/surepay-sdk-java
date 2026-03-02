@@ -6,14 +6,25 @@ import '../protocol/frame.dart';
 import '../models/surepay_error.dart';
 import '../logging/verbose_logger.dart';
 
-class Transport {
+/// Abstract transport for TCP communication (allows test doubles).
+abstract class Transport {
+  bool get isConnected;
+  Future<void> connect(String host, int port, Duration timeout);
+  Future<String> sendAndReceive(List<int> frameBytes, Duration timeout);
+  Future<void> close();
+}
+
+/// Default socket-based implementation.
+class SocketTransport extends Transport {
   Socket? _socket;
   final VerboseLogger _logger;
 
-  Transport(this._logger);
+  SocketTransport(this._logger);
 
+  @override
   bool get isConnected => _socket != null;
 
+  @override
   Future<void> connect(String host, int port, Duration timeout) async {
     await close();
     try {
@@ -23,6 +34,7 @@ class Transport {
     }
   }
 
+  @override
   Future<String> sendAndReceive(List<int> frameBytes, Duration timeout) async {
     final socket = _socket;
     if (socket == null) {
@@ -92,6 +104,7 @@ class Transport {
     }
   }
 
+  @override
   Future<void> close() async {
     if (_socket != null) {
       _socket!.destroy();

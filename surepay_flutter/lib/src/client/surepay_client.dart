@@ -25,11 +25,12 @@ class SurePayClient {
     Duration timeout = const Duration(seconds: 90),
     bool verbose = false,
     void Function(String)? logSink,
+    Transport? transportForTesting,
   })  : _host = host,
         _port = port,
         _timeout = timeout {
     _logger = VerboseLogger(enabled: verbose, logSink: logSink);
-    _transport = Transport(_logger);
+    _transport = transportForTesting ?? SocketTransport(_logger);
   }
 
   Future<void> connect() async {

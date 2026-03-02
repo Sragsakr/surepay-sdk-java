@@ -98,3 +98,30 @@ Transaction and reconciliation results use sealed types (`TransactionSuccess`/`T
 ## Example App
 
 See the [example/](example/) directory for a full demo application.
+
+## Testing
+
+Run the unit test suite with per-test visibility (each test name and result in the output):
+
+```bash
+cd surepay_flutter
+flutter test -r expanded
+```
+
+For machine-readable output (e.g. in CI), use:
+
+```bash
+flutter test -r json
+```
+
+To generate line coverage (produces `coverage/lcov.info`):
+
+```bash
+flutter test --coverage
+```
+
+**Coverage threshold**: The project aims for at least 80% line coverage of the public API (`lib/`). To enforce this in CI, run `flutter test --coverage` then either:
+- Use a script that parses `coverage/lcov.info` and exits non-zero if line coverage for `lib/` is below 80%, or
+- Use a tool such as `dlcov` (e.g. `dlcov -c 80 --lcov-gen="flutter test --coverage"`) with an appropriate path filter for `lib/`.
+
+Skipped tests must use `skip: 'reason'` so the run output shows a distinct skipped count and identifies each skipped test by name or reason (see project quickstart for examples).

@@ -7,6 +7,7 @@
 library;
 
 export 'src/client/surepay_client.dart';
+export 'src/client/transport.dart';
 export 'src/models/surepay_error.dart';
 export 'src/models/transaction_response.dart';
 export 'src/models/transaction_result.dart';
