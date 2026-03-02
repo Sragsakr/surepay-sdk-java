@@ -1,0 +1,34 @@
+﻿---
+description: Project Development Guidelines
+globs: ["**/*"]
+alwaysApply: true
+---
+# surepay-sdk-java Development Guidelines
+
+Auto-generated from all feature plans. Last updated: 2026-03-02
+
+## Active Technologies
+
+- Dart 3.x / Flutter 3.x (stable) + Flutter SDK; `dart:io` for TCP (`Socket`); no third-party protocol dependencies (001-surepay-flutter-sdk)
+
+## Project Structure
+
+```text
+src/
+tests/
+```
+
+## Commands
+
+# Add commands for Dart 3.x / Flutter 3.x (stable)
+
+## Code Style
+
+Dart 3.x / Flutter 3.x (stable): Follow standard conventions
+
+## Recent Changes
+
+- 001-surepay-flutter-sdk: Added Dart 3.x / Flutter 3.x (stable) + Flutter SDK; `dart:io` for TCP (`Socket`); no third-party protocol dependencies
+
+<!-- MANUAL ADDITIONS START -->
+<!-- MANUAL ADDITIONS END -->

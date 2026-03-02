@@ -1,0 +1,14 @@
+name: surepay_sdk
+description: SurePay POS payment SDK for Flutter. Communicates with SurePay terminals over TCP using the documented STX/ETX protocol. Pure Dart — no native code or method channels.
+version: 1.0.0
+homepage: https://github.com/xalaad/surepay-sdk-java
+
+environment:
+  sdk: ^3.0.0
+
+dependencies: {}
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
